@@ -80,14 +80,14 @@ const Footer = () => {
             <h4 className="text-white font-semibold mb-4">Connect</h4>
             <div className="space-y-3">
               <a 
-                href="mailto:contact@avenueglobal.com" 
+                href="mailto:sanskar@avenueglobal.in" 
                 className="flex items-center space-x-2 text-white/50 hover:text-royal-blue transition-colors text-sm"
               >
                 <Mail className="w-4 h-4" />
-                <span>contact@avenueglobal.com</span>
+                <span>sanskar@avenueglobal.in</span>
               </a>
               <a 
-                href="https://linkedin.com/company/avenue-global" 
+                href="https://www.linkedin.com/company/avenue-consulting-pvt-ltd/" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center space-x-2 text-white/50 hover:text-royal-blue transition-colors text-sm"
